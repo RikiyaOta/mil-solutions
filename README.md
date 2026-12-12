@@ -1,80 +1,106 @@
-# Mathematics in Lean
+# My Mathematics in Lean Solutions
 
-This tutorial depends on Lean 4, VS Code, and Mathlib.
-You can find the textbook both online and in this repository
-in
-[html format](https://leanprover-community.github.io/mathematics_in_lean/)
-or as a
-[pdf document](https://leanprover-community.github.io/mathematics_in_lean/mathematics_in_lean.pdf).
-The book is designed to be read as you
-work through examples and exercises,
-using a copy of this repository on your computer.
-Alternatively, you can use Github Codespaces or Gitpod to run Lean and VS Code in the cloud.
+> **Note:** This is a personal study repository, **not** the official *Mathematics in Lean*.
+> It is a copy of [leanprover-community/mathematics_in_lean](https://github.com/leanprover-community/mathematics_in_lean),
+> used to work through the exercises and track my own progress.
+> All credit for the textbook and the original exercise files goes to the original authors.
 
-This version of *Mathematics in Lean* is designed for [Lean 4](https://lean-lang.org/) and
-[Mathlib](https://github.com/leanprover-community/mathlib4).
-For the Lean 3 version, see [https://github.com/leanprover-community/mathematics_in_lean3](https://github.com/leanprover-community/mathematics_in_lean3).
+## このリポジトリについて
 
+このリポジトリは、[*Mathematics in Lean*](https://leanprover-community.github.io/mathematics_in_lean/)（以下 MIL）の公式リポジトリ [leanprover-community/mathematics_in_lean](https://github.com/leanprover-community/mathematics_in_lean) をコピーし、演習問題を解いていくための学習用リポジトリ。
 
-## To use this repository on your computer
+- 教科書の本文・演習ファイル・解答例（`solutions` フォルダ）などのオリジナルの内容は、すべて MIL の著者・コントリビューターによるものです。
+- このリポジトリで私が手を加えているのは、`MIL/` 以下の演習ファイルに書き込んだ自分の解答と、この README だけです。
 
-Do the following:
+## 進捗
 
-1. Install Lean 4 and VS Code following
-   these [instructions](https://lean-lang.org/install/).
+### C01 Introduction
 
-2. Fetch the repository by clicking on the forall symbol in the upper right corner of VS Code,
-   and choose `Open Project`, `Download Project`, and `Mathematics in Lean`.
+- [ ] S01 Getting Started
+- [ ] S02 Overview
 
-3. Each section in the textbook has an associated Lean file with examples and exercises.
-   You can find them in the folder `MIL`, organized by chapter.
-   We strongly recommend making a copy of that folder and experimenting and doing the
-   exercises in that copy.
-   This leaves the originals intact, and it also makes it easier to update the repository as it changes (see below).
-   You can call the copy `my_files` or whatever you want and use it to create
-   your own Lean files as well.
+### C02 Basics
 
-At that point, you can open the textbook in a web browser
-at [https://leanprover-community.github.io/mathematics_in_lean/](https://leanprover-community.github.io/mathematics_in_lean/)
-and start reading and doing the exercises in VS Code.
+- [x] S01 Calculating
+- [x] S02 Proving Identities in Algebraic Structures
+- [x] S03 Using Theorems and Lemmas
+- [x] S04 More on Order and Divisibility
+- [ ] S05 Proving Facts about Algebraic Structures
 
-The textbook and this repository are still a work in progress.
-You can update the repository by typing `git pull`
-followed by `lake exe cache get` inside the `mathematics_in_lean` folder.
-(This assumes that you have not changed the contents of the `MIL` folder,
-which is why we suggested making a copy.)
+### C03 Logic
 
+- [ ] S01 Implication and the Universal Quantifier
+- [ ] S02 The Existential Quantifier
+- [ ] S03 Negation
+- [ ] S04 Conjunction and Iff
+- [ ] S05 Disjunction
+- [ ] S06 Sequences and Convergence
 
-## To use this repository with Github Codespaces
+### C04 Sets and Functions
 
-If you have trouble installing Lean, you can use Lean directly in your browser using Github
-Codespaces.
-This requires a Github account. If you are signed in to Github, click here:
+- [ ] S01 Sets
+- [ ] S02 Functions
+- [ ] S03 The Schroeder-Bernstein Theorem
 
-<a href='https://codespaces.new/leanprover-community/mathematics_in_lean' target="_blank" rel="noreferrer noopener"><img src='https://github.com/codespaces/badge.svg' alt='Open in GitHub Codespaces' style='max-width: 100%;'></a>
+### C05 Elementary Number Theory
 
-Make sure the Machine type is `4-core`, and then press `Create codespace`
-(this might take a few minutes).
-This creates a virtual machine in the cloud,
-and installs Lean and Mathlib.
+- [ ] S01 Irrational Roots
+- [ ] S02 Induction and Recursion
+- [ ] S03 Infinitely Many Primes
+- [ ] S04 More Induction
 
-Opening any `.lean` file in the MIL folder will start Lean,
-though this may also take a little while.
-We suggest making a copy of the `MIL` directory, as described
-in the instructions above for using MIL on your computer.
-You can update the repository by opening a terminal in the browser
-and typing `git pull` followed by `lake exe cache get` as above.
+### C06 Discrete Mathematics
 
-Codespaces offers a certain number of free hours per month. When you are done working,
-press `Ctrl/Cmd+Shift+P` on your keyboard, start typing `stop current codespace`, and then
-select `Codespaces: Stop Current Codespace` from the list of options.
-If you forget, don't worry: the virtual machine will stop itself after a certain
-amount of time of inactivity.
+- [ ] S01 Finsets and Fintypes
+- [ ] S02 Counting Arguments
+- [ ] S03 Inductive Structures
 
-To restart a previous workspace, visit <https://github.com/codespaces>.
+### C07 Structures
 
+- [ ] S01 Structures
+- [ ] S02 Algebraic Structures
+- [ ] S03 Building the Gaussian Integers
 
-## Contributing
+### C08 Hierarchies
 
-PRs and issues should be opened at the upstream
-[source repository](https://github.com/avigad/mathematics_in_lean_source).
+- [ ] S01 Basics
+- [ ] S02 Morphisms
+- [ ] S03 Subobjects
+
+### C09 Groups and Rings
+
+- [ ] S01 Groups
+- [ ] S02 Rings
+
+### C10 Linear Algebra
+
+- [ ] S01 Vector Spaces
+- [ ] S02 Subspaces
+- [ ] S03 Endomorphisms
+- [ ] S04 Bases
+
+### C11 Topology
+
+- [ ] S01 Filters
+- [ ] S02 Metric Spaces
+- [ ] S03 Topological Spaces
+
+### C12 Differential Calculus
+
+- [ ] S01 Elementary Differential Calculus
+- [ ] S02 Differential Calculus in Normed Spaces
+
+### C13 Integration and Measure Theory
+
+- [ ] S01 Elementary Integration
+- [ ] S02 Measure Theory
+- [ ] S03 Integration
+
+## クレジットとライセンス
+
+- 原著: *Mathematics in Lean* — Jeremy Avigad, Patrick Massot ほか
+  - 教科書: <https://leanprover-community.github.io/mathematics_in_lean/>
+  - リポジトリ: <https://github.com/leanprover-community/mathematics_in_lean>
+  - ソース: <https://github.com/avigad/mathematics_in_lean_source>
+- ライセンス: 元リポジトリと同じく [Apache License 2.0](LICENSE) に従います。
+

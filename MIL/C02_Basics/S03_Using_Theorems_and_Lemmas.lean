@@ -1,3 +1,4 @@
+-- Modified by RikiyaOta: added my own solutions to the exercises.
 module
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 public import MIL.Common
