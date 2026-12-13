@@ -16,8 +16,8 @@
 
 ### C01 Introduction
 
-- [ ] S01 Getting Started
-- [ ] S02 Overview
+- [x] S01 Getting Started
+- [x] S02 Overview
 
 ### C02 Basics
 
@@ -25,7 +25,7 @@
 - [x] S02 Proving Identities in Algebraic Structures
 - [x] S03 Using Theorems and Lemmas
 - [x] S04 More on Order and Divisibility
-- [ ] S05 Proving Facts about Algebraic Structures
+- [x] S05 Proving Facts about Algebraic Structures
 
 ### C03 Logic
 
@@ -103,4 +103,3 @@
   - リポジトリ: <https://github.com/leanprover-community/mathematics_in_lean>
   - ソース: <https://github.com/avigad/mathematics_in_lean_source>
 - ライセンス: 元リポジトリと同じく [Apache License 2.0](LICENSE) に従います。
-
