@@ -30,7 +30,7 @@
 ### C03 Logic
 
 - [x] S01 Implication and the Universal Quantifier
-- [ ] S02 The Existential Quantifier
+- [x] S02 The Existential Quantifier
 - [ ] S03 Negation
 - [ ] S04 Conjunction and Iff
 - [ ] S05 Disjunction
