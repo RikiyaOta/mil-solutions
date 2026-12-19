@@ -31,7 +31,7 @@
 
 - [x] S01 Implication and the Universal Quantifier
 - [x] S02 The Existential Quantifier
-- [ ] S03 Negation
+- [x] S03 Negation
 - [ ] S04 Conjunction and Iff
 - [ ] S05 Disjunction
 - [ ] S06 Sequences and Convergence
