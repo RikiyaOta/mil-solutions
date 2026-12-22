@@ -33,7 +33,7 @@
 - [x] S02 The Existential Quantifier
 - [x] S03 Negation
 - [x] S04 Conjunction and Iff
-- [ ] S05 Disjunction
+- [x] S05 Disjunction
 - [ ] S06 Sequences and Convergence
 
 ### C04 Sets and Functions
