@@ -38,7 +38,7 @@
 
 ### C04 Sets and Functions
 
-- [ ] S01 Sets
+- [x] S01 Sets
 - [ ] S02 Functions
 - [ ] S03 The Schroeder-Bernstein Theorem
 
