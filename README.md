@@ -34,7 +34,7 @@
 - [x] S03 Negation
 - [x] S04 Conjunction and Iff
 - [x] S05 Disjunction
-- [ ] S06 Sequences and Convergence
+- [x] S06 Sequences and Convergence
 
 ### C04 Sets and Functions
 
