@@ -40,7 +40,7 @@
 
 - [x] S01 Sets
 - [x] S02 Functions
-- [ ] S03 The Schroeder-Bernstein Theorem
+- [x] S03 The Schroeder-Bernstein Theorem
 
 ### C05 Elementary Number Theory
 
