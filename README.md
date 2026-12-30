@@ -45,7 +45,7 @@
 ### C05 Elementary Number Theory
 
 - [x] S01 Irrational Roots
-- [ ] S02 Induction and Recursion
+- [x] S02 Induction and Recursion
 - [ ] S03 Infinitely Many Primes
 - [ ] S04 More Induction
 
