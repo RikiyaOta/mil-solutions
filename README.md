@@ -46,7 +46,7 @@
 
 - [x] S01 Irrational Roots
 - [x] S02 Induction and Recursion
-- [ ] S03 Infinitely Many Primes
+- [x] S03 Infinitely Many Primes
 - [ ] S04 More Induction
 
 ### C06 Discrete Mathematics
