@@ -108,7 +108,9 @@ theorem fib_add' : ∀ m n, fib (m + n + 1) = fib m * fib n + fib (m + 1) * fib 
     ring
 
 example (n : ℕ): (fib n) ^ 2 + (fib (n + 1)) ^ 2 = fib (2 * n + 1) := by
-  sorry
+  rw [two_mul, fib_add n n]
+  ring
+
 #check (@Nat.not_prime_iff_exists_dvd_lt :
   ∀ {n : ℕ}, 2 ≤ n → (¬Nat.Prime n ↔ ∃ m, m ∣ n ∧ 2 ≤ m ∧ m < n))
 
@@ -124,7 +126,8 @@ theorem ne_one_iff_exists_prime_dvd : ∀ {n}, n ≠ 1 ↔ ∃ p : ℕ, p.Prime 
       rw [Nat.not_prime_iff_exists_dvd_lt this] at h
       rcases h with ⟨m, mdvdn, mge2, -⟩
       have : m ≠ 1 := by omega
-      rw [ne_one_iff_exists_prime_dvd] at this
+      rw [ne_one_iff_exists_prime_dvd] at this -- 今証明している定理をここで使っている。
+      -- n の帰納法をしていて、m | n + 2 があるから、m < n + 2 が言えているので、ちゃんと帰納法の仮定を使っているとLeanが判断してくれるらしい。
       rcases this with ⟨p, primep, pdvdm⟩
       use p, primep
       exact pdvdm.trans mdvdn
